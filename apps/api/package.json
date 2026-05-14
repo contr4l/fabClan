@@ -1,0 +1,19 @@
+{
+  "name": "@fabclan/api",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "build": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@fastify/cors": "^11.0.0",
+    "@fabclan/content": "file:../../packages/content",
+    "@fabclan/shared": "file:../../packages/shared",
+    "@fabclan/sim": "file:../../packages/sim",
+    "fastify": "^5.0.0",
+    "tsx": "^4.20.0",
+    "zod": "^4.0.0"
+  }
+}

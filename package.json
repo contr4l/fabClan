@@ -1,0 +1,23 @@
+{
+  "name": "fabclan",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "concurrently -n api,web -c blue,green \"npm run dev -w @fabclan/api\" \"npm run dev -w @fabclan/web\"",
+    "dev:api": "npm run dev -w @fabclan/api",
+    "dev:web": "npm run dev -w @fabclan/web",
+    "build": "npm run build -w @fabclan/web && npm run build -w @fabclan/api",
+    "typecheck": "tsc --noEmit",
+    "check": "npm run typecheck && npm run build"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "concurrently": "^9.0.0",
+    "typescript": "^5.9.0"
+  }
+}

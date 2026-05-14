@@ -1,0 +1,130 @@
+buildings:
+  core:
+    build_required_level: 1
+    build_required_player_level: 1
+    level_costs:
+      1: { gold: 0, elixir: 0 }
+      2: { gold: 700, elixir: 0 }
+      3: { gold: 1120, elixir: 0 }
+      4: { gold: 1792, elixir: 0 }
+      5: { gold: 2867, elixir: 0 }
+
+  cannon:
+    build_required_level: 1
+    build_required_player_level: 1
+    level_costs:
+      1: { gold: 220, elixir: 0 }
+      2: { gold: 352, elixir: 0 }
+      3: { gold: 563, elixir: 0 }
+      4: { gold: 901, elixir: 0 }
+      5: { gold: 1442, elixir: 0 }
+
+  laser-tower:
+    build_required_level: 1
+    build_required_player_level: 2
+    level_costs:
+      1: { gold: 320, elixir: 0 }
+      2: { gold: 512, elixir: 0 }
+      3: { gold: 819, elixir: 0 }
+      4: { gold: 1311, elixir: 0 }
+      5: { gold: 2097, elixir: 0 }
+
+  arrow-tower:
+    build_required_level: 1
+    build_required_player_level: 1
+    level_costs:
+      1: { gold: 280, elixir: 0 }
+      2: { gold: 448, elixir: 0 }
+      3: { gold: 717, elixir: 0 }
+      4: { gold: 1147, elixir: 0 }
+      5: { gold: 1835, elixir: 0 }
+
+  catapult:
+    build_required_level: 2
+    build_required_player_level: 3
+    level_costs:
+      1: { gold: 520, elixir: 0 }
+      2: { gold: 832, elixir: 0 }
+      3: { gold: 1331, elixir: 0 }
+      4: { gold: 2130, elixir: 0 }
+      5: { gold: 3408, elixir: 0 }
+
+  barracks:
+    build_required_level: 1
+    build_required_player_level: 1
+    level_costs:
+      1: { gold: 260, elixir: 0 }
+      2: { gold: 416, elixir: 0 }
+      3: { gold: 666, elixir: 0 }
+      4: { gold: 1065, elixir: 0 }
+      5: { gold: 1704, elixir: 0 }
+
+  research-lab:
+    build_required_level: 1
+    build_required_player_level: 1
+    level_costs:
+      1: { gold: 300, elixir: 0 }
+      2: { gold: 480, elixir: 0 }
+      3: { gold: 768, elixir: 0 }
+      4: { gold: 1229, elixir: 0 }
+      5: { gold: 1966, elixir: 0 }
+
+  gold-storage:
+    build_required_level: 1
+    build_required_player_level: 1
+    level_costs:
+      1: { gold: 180, elixir: 0 }
+      2: { gold: 288, elixir: 0 }
+      3: { gold: 461, elixir: 0 }
+      4: { gold: 738, elixir: 0 }
+      5: { gold: 1180, elixir: 0 }
+
+  elixir-storage:
+    build_required_level: 1
+    build_required_player_level: 1
+    level_costs:
+      1: { gold: 160, elixir: 0 }
+      2: { gold: 256, elixir: 0 }
+      3: { gold: 410, elixir: 0 }
+      4: { gold: 655, elixir: 0 }
+      5: { gold: 1049, elixir: 0 }
+
+  gold-mine:
+    build_required_level: 1
+    build_required_player_level: 1
+    level_costs:
+      1: { gold: 120, elixir: 0 }
+      2: { gold: 192, elixir: 0 }
+      3: { gold: 307, elixir: 0 }
+      4: { gold: 492, elixir: 0 }
+      5: { gold: 786, elixir: 0 }
+
+  elixir-collector:
+    build_required_level: 1
+    build_required_player_level: 1
+    level_costs:
+      1: { gold: 120, elixir: 0 }
+      2: { gold: 192, elixir: 0 }
+      3: { gold: 307, elixir: 0 }
+      4: { gold: 492, elixir: 0 }
+      5: { gold: 786, elixir: 0 }
+
+  spell-factory:
+    build_required_level: 2
+    build_required_player_level: 2
+    level_costs:
+      1: { gold: 340, elixir: 0 }
+      2: { gold: 544, elixir: 0 }
+      3: { gold: 870, elixir: 0 }
+      4: { gold: 1393, elixir: 0 }
+      5: { gold: 2228, elixir: 0 }
+
+  wall:
+    build_required_level: 1
+    build_required_player_level: 1
+    level_costs:
+      1: { gold: 10, elixir: 0 }
+      2: { gold: 50, elixir: 0 }
+      3: { gold: 250, elixir: 0 }
+      4: { gold: 1250, elixir: 0 }
+      5: { gold: 6250, elixir: 0 }
